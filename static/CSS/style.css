@@ -1,0 +1,150 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #F1F3F6; /* Flipkart light grey-blue */
+}
+
+header {
+    width: 100%;
+    height: 67px;
+    background-color: #2874F0; /* Flipkart blue */
+    padding: 5px;
+}
+
+.main-bg {
+    background: linear-gradient(135deg, #e3f2fd 0%, #ffffff 80%);
+    min-height: 0;
+    width: 100%;
+}
+
+.nm h4 {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.nav-tabs {
+    background-color: #2874F0; /* Flipkart blue */
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.nav-tabs .nav-link {
+    text-decoration: none !important;
+    color: white;
+}
+
+/* GENERAL HOVER */
+.nav-tabs .nav-link:hover {
+    background-color: #1565C0 !important; /* darker flipkart blue */
+    color: white !important;
+}
+
+/* ACTIVE TAB */
+.nav-tabs .nav-link.active {
+    background-color: #FFD700 !important; /* Flipkart yellow */
+    color: black !important;
+}
+
+/* LOGOUT SPECIAL HOVER */
+.nav-tabs .nav-link.logout-link:hover {
+    background-color: red !important;
+    color: white !important;
+}
+
+.flash-message {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 500;
+    z-index: 9999;
+    pointer-events: none;
+    opacity: 1;
+}
+
+.product-card {
+    max-width: 320px;
+    margin: 10px auto;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #ffffff, #F1F3F6);
+    backdrop-filter: blur(6px);
+    padding: 8px 12px;
+}
+
+.product-card button {
+    padding: 8px;
+    font-size: 14px;
+    padding: 10px;
+    background-color: #2874F0;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+.update-card {
+    max-width: 650px;
+    margin: 20px auto;
+    border-radius: 12px;
+    padding: 20px;
+    background: linear-gradient(135deg, #e3f2fd 0%, #ffffff 70%);
+    backdrop-filter: blur(5px);
+}
+
+.view-card {
+    max-width: 380px;
+    margin: 15px auto;
+    border-radius: 12px;
+    padding: 12px 16px;
+    background: linear-gradient(135deg, #F1F3F6 0%, #ffffff 70%);
+    backdrop-filter: blur(4px);
+}
+
+.view-card .btn {
+    padding: 8px;
+    font-size: 14px;
+    border-radius: 8px;
+    background-color: #2874F0;
+    color: white;
+}
+
+.btn-sm {
+    padding: 1px 6px;
+    font-size: 10px;
+    background-color: #1565C0;
+    border: 1px black solid;
+    border-radius: 10px;
+}
+
+.profile-card {
+    max-width: 420px;
+    background: linear-gradient(135deg, #F1F3F6 0%, #ffffff 60%);
+    padding: 15px;
+    border-radius: 12px;
+    margin: 20px auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    border: 1px solid #e5e5e5;
+}
+
+.dropdown-menu .dropdown-item:hover {
+    background-color: #FFD700 !important;
+    color: black !important;
+}
+
+/* MOBILE NAV BUTTON */
+.mobile-nav-toggle {
+    background: #2874F0;
+    border: none;
+    font-size: 26px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#mobileMenu {
+    background: #2874F0;
+}
